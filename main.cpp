@@ -6,5 +6,6 @@ int main(){
     cout << "Hi" ; 
     string work;
     cin >> work;
+    cout << "You study in " << work << "." <<endl;
     return 0;
 }

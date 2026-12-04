@@ -6,7 +6,7 @@ int main(){
     cout << "Hi" ; 
     int name; 
     cin >> name;
-    
+    cout << "Nice to meet you " << name << "." << endl;
 
     return 0;
 }

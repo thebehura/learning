@@ -7,5 +7,9 @@ int main(){
     int age;
     cin >> age;
     cout << "Your age is "<< age <<"."<< endl;
+    int name; 
+    cin >> name;
+    cout << "Nice to meet you " << name << "." << endl;
+
     return 0;
 }
